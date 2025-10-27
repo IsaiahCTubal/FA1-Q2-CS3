@@ -1,0 +1,11 @@
+#wrapper {
+    width: 500px;
+}
+
+nav {
+    float: left;
+}
+
+main {
+    clear: right;
+}
